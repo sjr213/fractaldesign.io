@@ -18,10 +18,10 @@ let firstAttractorsTime = false;
 
 // First index slides start at 
 // ranges from 0 to number of slides - 4
-let firstIndex3D = 32;                  // current max = 15 x 12 = 180 - 4 = 176
-let firstIndexFractals = 224;          // current max = 38 x 12 = 456 - 4 = 452
-let firstIndexAutomata = 212;          // current max = 35 x 12 = 420 - 4 = 404
-let firstIndexAttractors = 212;        // current max = 31 x 12 = 372 - 4 = 356
+let firstIndex3D = 36;                  // current max = 15 x 12 = 180 - 4 = 176
+let firstIndexFractals = 230;          // current max = 38 x 12 = 456 - 4 = 452
+let firstIndexAutomata = 216;          // current max = 35 x 12 = 420 - 4 = 404
+let firstIndexAttractors = 216;        // current max = 31 x 12 = 372 - 4 = 356
 
 let _groupsFractal3D;
 let _groupsFractals;
